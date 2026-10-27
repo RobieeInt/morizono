@@ -81,8 +81,10 @@
             overflow-x: clip;
         }
 
+        /* Jangan ikut overflow-x: clip di atas — tombol close nempel di pojok banner */
         #banner-modal-inner {
             max-width: min(90vw, 480px);
+            overflow: visible;
         }
 
         #banner-img {
@@ -152,7 +154,8 @@
         <div id="banner-modal-inner" class="relative w-full max-w-md">
             {{-- Tombol close --}}
             <button id="banner-close" type="button" aria-label="Tutup banner"
-                class="absolute -top-2 right-0 translate-x-1/2 rounded-full bg-white shadow-md w-8 h-8 flex items-center justify-center text-gray-700 text-xl leading-none">
+                class="absolute z-10 rounded-full bg-white shadow-md w-8 h-8 flex items-center justify-center text-gray-700 text-xl leading-none"
+                style="top:-10px;right:-10px">
                 <span aria-hidden="true">&times;</span>
             </button>
 
