@@ -107,9 +107,11 @@
         </div>
     </div>
 
-    <a href="https://wa.me/6282280000326" target="_blank" rel="noopener noreferrer"
-        class="fixed left-4 bottom-5 z-20 block shadow-lg transition hover:opacity-90"
-        aria-label="Chat via WhatsApp">
-        <img src="{{ asset('whatsapp.svg') }}" alt="WhatsApp" width="48" height="48" class="w-12 h-12" />
-    </a>
+<a href="https://wa.me/6282280000326?text={{ urlencode('Halo! Saya mendapatkan info dari website Morizono dan ingin berkonsultasi mengenai hunian Morizono.') }}"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="fixed left-4 bottom-5 z-20 block shadow-lg transition hover:opacity-90"
+    aria-label="Chat via WhatsApp">
+    <img src="{{ asset('whatsapp.svg') }}" alt="WhatsApp" width="48" height="48" class="w-12 h-12" />
+</a>
 </section>
